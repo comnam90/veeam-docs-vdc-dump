@@ -3,7 +3,7 @@ title: "Connecting Veeam Data Cloud Vault with Veeam Backup & Replication Using 
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/vault_vbr_web.html"
-last_updated: "6/3/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -12,7 +12,7 @@ product_version: ""
 
 You can use Veeam Data Cloud Vault as a target location for backups created by Veeam Backup & Replication. To do this, you must add a storage vault as an object storage repository in Veeam Backup & Replication and configure a backup job targeted at this repository.
 
-For the Azure editions of Veeam Data Cloud Vault, you do not need to obtain credentials for the storage vault and provide them when connecting to Veeam Data Cloud Vault in Veeam Backup & Replication. Instead, you follow the procedure of connecting the products. Once the procedure is completed, Veeam Backup & Replication uses a security certificate to connect to Veeam Data Cloud Vault and transfer backup data to the target location over a secure connection.
+You do not need to obtain credentials for the storage vault and provide them when connecting to Veeam Data Cloud Vault in Veeam Backup & Replication. Instead, you follow the procedure of connecting the products. Once the procedure is completed, Veeam Backup & Replication uses a security certificate to connect to Veeam Data Cloud Vault and transfer backup data to the target location over a secure connection.
 
 If your customer uses Veeam Backup & Replication earlier than build 13.0.1.2067, before you start connecting Veeam Data Cloud Vault with Veeam Backup & Replication, make sure the following requirements are met:
 
@@ -82,3 +82,4 @@ For more information, see [Assigning Storage Vaults to Workloads](vault_storage_
 
 For more information, see the [Adding Veeam Data Cloud Vault Using Web UI](https://helpcenter.veeam.com/docs/vbr/userguide/vdcv_add_web.html?ver=13) section in the Veeam Backup & Replication User Guide.
 
+Page updated 2026-07-30
