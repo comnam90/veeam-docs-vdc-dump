@@ -3,7 +3,7 @@ title: "Editing Veeam Service Account"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/azure_settings_accounts_service_edit.html"
-last_updated: "6/2/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -13,6 +13,7 @@ product_version: ""
 You can edit the Veeam service account settings to:
 
 * Allow Veeam Data Cloud for Microsoft Azure to access additional subscriptions in your Azure tenant and protect their resources.
+* Remove subscriptions from the Veeam Data Cloud for Microsoft Azure protection scope.
 * Update Veeam service account permissions if they become outdated — for example, when a newly introduced feature requires additional permissions.
 
 To edit the Veeam service account settings, perform the following steps:
@@ -41,6 +42,11 @@ If you are adding a new subscription to the protection scope of Veeam Data Cloud
 1. In the Subscriptions to protect field, click the subscription link.
 2. In the Subscriptions window, select the subscription that you want to add to the protection scope, and click Apply.
 
+|  |
+| --- |
+| Note |
+| You can remove a subscription from the Veeam Data Cloud for Microsoft Azure protection scope. To do this, clear the check box next to the subscription and click Apply. |
+
 [![Editing Veeam Service Account](images/azure_settings_accounts_service_view_edit_sub.webp)](images/azure_settings_accounts_service_view_edit_sub.webp)
 
 1. At the Permission Check step of the wizard, add any missing permissions to Veeam Data Cloud.
@@ -67,3 +73,4 @@ To add missing permissions for an existing subscription, perform the following s
 
 [![Editing Veeam Service Account](images/azure_settings_accounts_service_view_edit_summary.webp)](images/azure_settings_accounts_service_view_edit_summary.webp)
 
+Page updated 2026-07-28
