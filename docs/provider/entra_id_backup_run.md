@@ -3,7 +3,7 @@ title: "Starting Backup Policies"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/entra_id_backup_run.html"
-last_updated: "3/30/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -16,12 +16,10 @@ To start a backup policy, do the following:
 
 1. On the Entra ID page, click the name of the tenant you want to manage.
 2. Select Policies.
-3. Select the backup policy you want to start:
+3. On the Policies page, in the Actions column of the policy that you want to start, click the menu icon and select Run Backup.
 
-* Select Log to back up your Entra ID audit logs.
-* Select Tenant to back up your Entra ID objects.
-
-1. Click Run Backup. Veeam Data Cloud will start the backup session and create a restore point.
+Veeam Data Cloud will start the backup session and create a restore point.
 
 [![Viewing Backup Sessions](images/entra_id_backup_run.webp)](images/entra_id_backup_run.webp "Viewing Backup Sessions")
 
+Page updated 2026-07-23
