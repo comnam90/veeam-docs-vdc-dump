@@ -3,7 +3,7 @@ title: "Adding AWS KMS Connections"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/sf_settings_kms_add.html"
-last_updated: "6/18/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -18,8 +18,12 @@ To add a connection to the AWS Key Management service, do the following:
 2. Select Settings.
 3. Select the Cloud Providers tab.
 4. Click Add Cloud Provider Connection.
-5. In the Connect to Key Management Service window, specify an access key pair. Veeam Data Cloud will use it to authenticate requests to the AWS Key Management service.
-6. Click Save.
+5. In the Add Cloud Provider Connection window, from the Cloud Provider drop-down list, select AWS.
+6. From the Connection Type drop-down list, select KMS.
+7. In the Access Key ID field, enter the access key ID of the AWS account.
+8. In the Secret Access Key field, enter the secret access key of the AWS account.
+9. Click Save.
 
 [![Adding AWS KMS Connections](images/sf_settings_kms_add.webp)](images/sf_settings_kms_add.webp "Adding AWS KMS Connections")
 
+Page updated 2026-07-01
