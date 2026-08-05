@@ -3,7 +3,7 @@ title: "Considerations and Limitations"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/vault_considerations.html"
-last_updated: "7/2/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -64,16 +64,18 @@ To overcome this limitation, either upgrade the OS on the backup server or insta
 
 This requirement does not apply to Veeam Backup & Replication build 13.0.1.2067 and later. Starting from this product version, Veeam Backup & Replication and Veeam Data Cloud Vault are connected directly, without using the Veeam My Account portal.
 
-* To use AWS editions of Veeam Data Cloud Vault with Veeam Backup & Replication, you must enable immutability for the object storage repository and data encryption for the backup job targeted at this repository in Veeam Backup & Replication.
+* [For AWS editions of Veeam Data Cloud Vault with Veeam Backup & Replication earlier than version 13.1] You must enable immutability for the object storage repository and data encryption for the backup job targeted at this repository in Veeam Backup & Replication.
 
 * To enable immutability for the object storage repository, select the Make backups immutable check box at the Bucket step of the New Object Storage Repository wizard and specify the necessary immutability period. For more information, see the [Specify Object Storage Settings](https://helpcenter.veeam.com/docs/vbr/userguide/amazon_storage_details.html?ver=13) section in the Veeam Backup & Replication User Guide.
 * To enable data encryption for the backup job, select the Enable backup file encryption check box at the Storage step of the New Backup Job wizard and specify the data encryption settings. For more information, see the [Storage Settings](https://helpcenter.veeam.com/docs/vbr/userguide/backup_job_advanced_storage_vm.html?ver=13) section in the Veeam Backup & Replication User Guide.
 
-* For the AWS editions of Veeam Data Cloud Vault, you must select Infrequent Access as the Amazon S3 storage class when adding a storage vault as an object storage repository in Veeam Backup & Replication. For details, see the [Specifying Amazon S3 Storage Classes](https://helpcenter.veeam.com/docs/vbr/userguide/amazon_storage_details.html?ver=13#specifying-amazon-s3-storage-classes) section in the Veeam Backup & Replication User Guide.
+* [For AWS editions of Veeam Data Cloud Vault with Veeam Backup & Replication earlier than version 13.1] You must select Infrequent Access as the Amazon S3 storage class when adding a storage vault as an object storage repository in Veeam Backup & Replication. For details, see the [Specifying Amazon S3 Storage Classes](https://helpcenter.veeam.com/docs/vbr/userguide/amazon_storage_details.html?ver=13#specifying-amazon-s3-storage-classes) section in the Veeam Backup & Replication User Guide.
 
 Integration with Veeam Backup for Microsoft Azure
 
-You cannot connect a storage vault as an external repository in Veeam Backup & Replication to copy backups created by Veeam Backup for Microsoft Azure or to restore data from such backups. To create backup copies of Veeam Backup for Microsoft Azure backups or to restore data from them in Veeam Data Cloud Vault, you must add the storage vault as an Azure-type object storage repository using your Microsoft Azure storage account credentials. To be able to do that, perform the following steps:
+Starting from Veeam Backup & Replication version 13.1, you can add a storage vault as an external repository in Veeam Backup & Replication to copy backups created by Veeam Backup for Microsoft Azure or to restore data from such backups. For more information, see the [Adding External Repositories](https://helpcenter.veeam.com/docs/vbr/userguide/external_repositories_add.html?ver=13) section in the Veeam Backup & Replication User Guide.
+
+In earlier versions of Veeam Backup & Replication, this functionality is available through a workaround. To create backup copies of Veeam Backup for Microsoft Azure backups or to restore data from them, you must add the storage vault as an Azure-type object storage repository using your Microsoft Azure storage account credentials. To do this, complete the following steps:
 
 1. Configure Veeam Backup for Microsoft Azure to work with Veeam Data Cloud Vault. For more information, see the [Adding Storage Vaults Using Web UI](https://helpcenter.veeam.com/docs/vbazure/guide/repository_vdc_add_ui.html?ver=8.1) section in the Veeam Backup for Microsoft Azure User Guide.
 2. Configure Veeam Backup for Microsoft Azure backup jobs with a Veeam Data Cloud storage vault used as the target location.
@@ -83,3 +85,4 @@ You cannot connect a storage vault as an external repository in Veeam Backup & R
 
 To learn more about restore limitations for backups in Veeam Data Cloud storage vaults, see the [Considerations and Limitations: Restore](https://helpcenter.veeam.com/docs/vbazure/guide/limitations.html?ver=8.1#restore) section in the Veeam Backup for Microsoft Azure User Guide.
 
+Page updated 2026-07-30
