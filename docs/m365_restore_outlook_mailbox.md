@@ -3,7 +3,7 @@ title: "Restoring Outlook Mailboxes"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/m365_restore_outlook_mailbox.html"
-last_updated: "7/3/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -144,3 +144,4 @@ To restore specific items from an Express Outlook backup without restoring the e
 1. [Optional] In the Restore reason section, specify a reason for the restore.
 2. Click Restore to start the restore process.
 
+Page updated 2026-08-04
