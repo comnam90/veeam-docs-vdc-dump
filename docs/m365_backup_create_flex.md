@@ -79,4 +79,4 @@ For SharePoint Sites, you can also click Upload a CSV file to upload a .CSV file
 | TIP |
 | During your initial full backup, Microsoft may be throttling your traffic due to the high load of Microsoft Exchange data. To mitigate this, you can temporarily disable Microsoft Exchange throttling in the Microsoft 365 admin center. For detailed instructions on how to disable Microsoft throttling, see [this Veeam KB article](https://www.veeam.com/kb4198). |
 
-Page updated 2026-07-10
+Page updated 2026-08-04
