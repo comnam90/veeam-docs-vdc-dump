@@ -3,7 +3,7 @@ title: "Step 3. Specify Policy Source"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/azure_backup_create_files_source.html"
-last_updated: "3/30/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -24,9 +24,10 @@ At the Source step of the wizard, specify an Azure account, region and resources
 1. From the Type drop-down list, choose a selection criteria for the file shares that you want to protect. You can select the following options:
 
 * File Share — select this option if you want to protect specific file shares.
+* Storage Account — select this option if you want to protect all file shares in the selected Azure storage account.
 * Resource Group — select this option if you want to protect all file shares from specific resource groups.
 
-1. From the Select one or more resources drop-down list, select resources that you want to protect. Click Add.
+1. From the Select one or more resources drop-down list, select resources that you want to protect and click Add.
 
 |  |
 | --- |
@@ -37,3 +38,4 @@ If you need to remove a resource from the backup scope, select the resource and 
 
 [![Specify Policy Source](images/azure_backup_create_files_source.webp)](images/azure_backup_create_files_source.webp "Specify Policy Source")
 
+Page updated 2026-07-28
