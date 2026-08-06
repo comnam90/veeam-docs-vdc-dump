@@ -3,7 +3,7 @@ title: "Restoring Outlook Mailboxes"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/m365_restore_outlook_mailbox.html"
-last_updated: "7/3/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -45,6 +45,8 @@ If you select this option, you can use the Advanced options toggle to display mo
 * Restore to alternate location. Select this option if you want to restore the mailbox to another mailbox.
 
 If you select this option, in the Organization member and Target folder path fields select the user of the target mailbox and specify the target mailbox folder path.
+
+For multi-geo tenants, the target mailbox must belong to the same protected regions as the current tenant.
 
 You can also click Advanced options to display more options. For details, see the next step of the procedure.
 
@@ -142,3 +144,4 @@ To restore specific items from an Express Outlook backup without restoring the e
 1. [Optional] In the Restore reason section, specify a reason for the restore.
 2. Click Restore to start the restore process.
 
+Page updated 2026-08-04

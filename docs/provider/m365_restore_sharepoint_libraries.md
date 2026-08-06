@@ -3,7 +3,7 @@ title: "Restoring SharePoint Libraries"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/m365_restore_sharepoint_libraries.html"
-last_updated: "6/16/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -37,6 +37,8 @@ To restore a SharePoint library from the backup:
 1. Restore items to the original list. If you select this option, the library will be restored to the list of the site you specified.
 2. Restore items to the following list. If you select this option, in the List name field, type the name of the list. The library will be restored to the site and list you specified. If the target list does not exist, the restore process will fail.
 
+For multi-geo tenants, the target site must belong to the same protected regions as the current tenant.
+
 You can click Advanced options to display more options.
 
 [![Restoring SharePoint Libraries](images/m365_restore_sharepoint_library_original.webp)](images/m365_restore_sharepoint_library_original.webp "Restoring SharePoint Libraries")
@@ -65,3 +67,4 @@ You can click Advanced options to display more options.
 | tip |
 | You can download SharePoint libraries to your computer. To do that, in the Actions column of the SharePoint library, click Download. Veeam Data Cloud will save the SharePoint content to a .ZIP file. For more information on how to get the downloaded data, see [Obtaining Downloaded Items](m365_obtain_downloaded_items.md). |
 
+Page updated 2026-08-04

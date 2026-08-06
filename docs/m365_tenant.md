@@ -3,7 +3,7 @@ title: "Managing Microsoft 365 Tenants"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/m365_tenant.html"
-last_updated: "3/26/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -20,3 +20,4 @@ In This Section
 * [Adding Multi-Geo Microsoft 365 Tenants](m365_tenant_add_multigeo.md)
 * [Viewing Microsoft 365 Tenants](m365_tenant_view.md)
 
+Page updated 2026-07-24
