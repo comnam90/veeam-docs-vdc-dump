@@ -3,7 +3,7 @@ title: "Restoring SharePoint List Items"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/m365_restore_sharepoint_items.html"
-last_updated: "6/16/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -38,6 +38,8 @@ To restore a list item, click the name of the list that contains the item. Selec
 
 * To site alias. Select this option if you want to restore the list or list item to another site within the same SharePoint instance. Type the Root Site URL and the Site URL. Veeam Data Cloud for Microsoft 365 will display the resulting URL of the target site. If the target site does not exist, the restore process will fail.
 
+For multi-geo tenants, the target site must belong to the same protected regions as the current tenant.
+
 1. Restore items to the original list. If you select this option, the item will be restored to the original list of the site you specified.
 2. Restore items to the following list. If you select this option, in the List name field, type the name of the list. The item will be restored to the site and list you specified. If the target list does not exist, the restore process will fail.
 
@@ -51,3 +53,4 @@ To restore a list item, click the name of the list that contains the item. Selec
 | NOTE |
 | Options to download SharePoint lists and list items are unavailable. |
 
+Page updated 2026-08-04
