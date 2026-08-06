@@ -3,7 +3,7 @@ title: "Restoring Entire OneDrive"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/m365_restore_onedrive_entire.html"
-last_updated: "7/3/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -111,3 +111,4 @@ Select the Fast restore check box if you want to select from the fastest availab
 
 [![Restoring Entire OneDrive](images/m365_restore_express_onedrive_options.webp)](images/m365_restore_express_onedrive_options.webp "Restoring Entire OneDrive")
 
+Page updated 2026-08-04
