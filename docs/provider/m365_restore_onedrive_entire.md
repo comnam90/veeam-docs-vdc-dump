@@ -3,7 +3,7 @@ title: "Restoring Entire OneDrive"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/m365_restore_onedrive_entire.html"
-last_updated: "7/3/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -42,6 +42,8 @@ If you select this option, do the following:
 
 1. In the Organization member field, specify the target user account.
 2. In the Target folder path field, specify the name of the folder where to restore OneDrive.
+
+For multi-geo tenants, the target OneDrive must belong to the same protected regions as the current tenant.
 
 [![Restoring Entire OneDrive](images/m365_restore_onedrive_entire_original_location.webp)](images/m365_restore_onedrive_entire_original_location.webp "Restoring Entire OneDrive")
 
@@ -109,3 +111,4 @@ Select the Fast restore check box if you want to select from the fastest availab
 
 [![Restoring Entire OneDrive](images/m365_restore_express_onedrive_options.webp)](images/m365_restore_express_onedrive_options.webp "Restoring Entire OneDrive")
 
+Page updated 2026-08-04
