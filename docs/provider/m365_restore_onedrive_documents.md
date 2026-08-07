@@ -3,7 +3,7 @@ title: "Restoring OneDrive Documents"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/m365_restore_onedrive_documents.html"
-last_updated: "6/16/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -36,6 +36,8 @@ If you select this option, do the following:
 1. In the Organization member field, specify the target user account.
 2. In the Target folder path field, specify the name of the folder where to restore the OneDrive document.
 
+For multi-geo tenants, the target OneDrive must belong to the same protected regions as the current tenant.
+
 [![Restoring OneDrive Document](images/m365_restore_onedrive_doc_original.webp)](images/m365_restore_onedrive_doc_original.webp "Restoring OneDrive Document")
 
 1. [Optional] In the Restore reason section, specify a reason for the restore.
@@ -64,3 +66,4 @@ If you select this option, do the following:
 | tip |
 | You can download OneDrive documents to your computer. To do that, select the check box next to the OneDrive document and click Download. Veeam Data Cloud will save the OneDrive document to a .ZIP file. For more information on how to get the downloaded data, see [Obtaining Downloaded Items](m365_obtain_downloaded_items.md). |
 
+Page updated 2026-08-04
