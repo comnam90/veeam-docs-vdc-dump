@@ -3,7 +3,7 @@ title: "Removing AWS KMS Connections"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/sf_settings_kms_remove.html"
-last_updated: "6/18/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -18,7 +18,8 @@ To remove a connection, do the following:
 2. Select Settings.
 3. Select the Cloud Providers tab.
 4. Click Delete next to the AWS Key Management Service connection that you want to remove.
-5. Click Remove to confirm the deletion.
+5. Click OK to confirm the deletion.
 
 [![Removing AWS KMS Connections](images/sf_settings_kms_remove.png)](images/sf_settings_kms_remove.png "Removing AWS KMS Connections")
 
+Page updated 2026-07-01
