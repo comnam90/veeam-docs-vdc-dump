@@ -3,7 +3,7 @@ title: "Restoring SharePoint Documents"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/m365_restore_sharepoint_documents.html"
-last_updated: "6/16/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -36,6 +36,8 @@ To restore a SharePoint document from the backup:
 
 * To site alias. Select this option if you want to restore the document to another site within the same SharePoint instance. Type the Root Site URL and the Site URL. Veeam Data Cloud for Microsoft 365 will display the resulting URL of the target site. If the target site does not exist, the restore process will fail.
 
+For multi-geo tenants, the target site must belong to the same protected regions as the current tenant.
+
 1. Restore items to the original list. If you select this option, the document will be restored to the original list of the site you specified.
 2. Restore items to the following list. If you select this option, in the List name field, type the name of the list. The document will be restored to the site and list you specified. If the target list does not exist, the restore process will fail.
 
@@ -50,3 +52,4 @@ To restore a SharePoint document from the backup:
 | tip |
 | You can download SharePoint documents to your computer. To do that, in the Actions column of the SharePoint document, click Download. Veeam Data Cloud will save SharePoint document to a .ZIP file. For more information on how to get the downloaded data, see [Obtaining Downloaded Items](m365_obtain_downloaded_items.md). |
 
+Page updated 2026-08-04
