@@ -3,7 +3,7 @@ title: "Adding Microsoft 365 Tenants"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/sp_m365_tenant_add.html"
-last_updated: "7/7/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -13,6 +13,8 @@ product_version: ""
 To start protecting the Microsoft 365 tenant data, you must add the Microsoft 365 tenant to Veeam Data Cloud.
 
 Before you start adding the tenant, check [Considerations and Limitations](m365_considerations_limitations.md).
+
+For information on how to add a multi-geo tenant to Veeam Data Cloud, see [Adding Multi-Geo Microsoft 365 Tenants](sp_m365_tenant_add_multigeo.md).
 
 To add a Microsoft 365 tenant, do the following:
 
@@ -149,3 +151,4 @@ You can click Skip to skip this step if you do not want to connect the tenant to
 | tip |
 | To ensure the manual connection is successful, confirm the following:   * You created an application registration in your Microsoft Entra ID and not an Enterprise application. * The manually created app registration is within the correct tenant ID. For more information, see [this Microsoft article](https://learn.microsoft.com/en-us/sharepoint/find-your-office-365-tenant-id). * You assigned all the required permissions to the application registration and ensured that all required permissions are consented to. For more information, see [this Microsoft article](https://learn.microsoft.com/en-us/entra/identity-platform/application-consent-experience). |
 
+Page updated 2026-07-17
