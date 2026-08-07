@@ -55,6 +55,8 @@ You can also click Upload a CSV file to upload a .CSV file with one SharePoint s
 * Click Select next to Teams and select teams to back up. You can select whether to back up team posts if you enabled [team posts backup](m365_enable_team_chats_backup.md).
 * Click Select next to Partial Organization and select from the following processing options: Mailboxes, Archive Mailboxes, OneDrive, Sites, Teams, Teams Posts (if [enabled](m365_enable_team_chats_backup.md)). When a partial organization backup policy session starts, Veeam Data Cloud will check the entire content of the partial organization and the list of items to back up will be automatically updated. For example, if some mailboxes were added or deleted from the partial organization between backup policy runs, the backup policy will reflect those changes.
 
+For multi-geo tenants, Veeam Data Cloud also shows the location of the data for the objects you select to back up. Only objects located in the mapped regions for the tenant are visible.
+
 [![Creating Flex Backup Policies](images/m365_backup_create_flex_specific.webp)](images/m365_backup_create_flex_specific.webp "Creating Flex Backup Policies")
 
 1. If you want to exclude specific objects from the backup policy, select the Exclude some items check box. Then click Select next to Users, Groups, SharePoint Sites or Teams and select specific objects to exclude.
@@ -77,4 +79,4 @@ For SharePoint Sites, you can also click Upload a CSV file to upload a .CSV file
 | TIP |
 | During your initial full backup, Microsoft may be throttling your traffic due to the high load of Microsoft Exchange data. To mitigate this, you can temporarily disable Microsoft Exchange throttling in the Microsoft 365 admin center. For detailed instructions on how to disable Microsoft throttling, see [this Veeam KB article](https://www.veeam.com/kb4198). |
 
-Page updated 2026-07-10
+Page updated 2026-08-04
