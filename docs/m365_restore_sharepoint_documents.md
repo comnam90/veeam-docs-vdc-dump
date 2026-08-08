@@ -3,7 +3,7 @@ title: "Restoring SharePoint Documents"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/m365_restore_sharepoint_documents.html"
-last_updated: "6/16/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -52,3 +52,4 @@ For multi-geo tenants, the target site must belong to the same protected regions
 | tip |
 | You can download SharePoint documents to your computer. To do that, in the Actions column of the SharePoint document, click Download. Veeam Data Cloud will save SharePoint document to a .ZIP file. For more information on how to get the downloaded data, see [Obtaining Downloaded Items](m365_obtain_downloaded_items.md). |
 
+Page updated 2026-08-04

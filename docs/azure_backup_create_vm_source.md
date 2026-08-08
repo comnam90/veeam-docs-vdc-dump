@@ -3,7 +3,7 @@ title: "Step 3. Specify Policy Source"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/azure_backup_create_vm_source.html"
-last_updated: "4/14/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -32,8 +32,9 @@ At the Source step of the wizard, specify an Azure account, region and resources
 * Virtual machines — select this option if you want to protect specific virtual machines.
 * Resource Group — select this option if you want to protect all virtual machines from specific resource groups.
 * Tag — select this option if you want to protect virtual machines with specific tags.
+* Subscription — select this option if you want to protect all virtual machines in the selected Azure subscription.
 
-1. From the Select one or more resources drop-down list, select resources that you want to protect. Click Add.
+1. From the Select one or more resources drop-down list, select resources that you want to protect and click Add.
 
 Repeat steps a and b for each virtual machine or group of virtual machines that you want to add to the backup scope.
 
@@ -46,3 +47,4 @@ If you need to remove a resource from the backup scope, select the resource and 
 
 [![Specify Policy Source](images/azure_backup_create_vm_source.png)](images/azure_backup_create_vm_source.png "Specify Policy Source")
 
+Page updated 2026-07-28
