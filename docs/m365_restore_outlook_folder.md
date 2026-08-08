@@ -3,7 +3,7 @@ title: "Restoring Outlook Folders"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/m365_restore_outlook_folder.html"
-last_updated: "7/1/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -62,3 +62,4 @@ You can also click Advanced options to display more options.
 | tip |
 | You can download mailbox folders to your computer. To do that, select the check box next to the folder you want to download and click Download. Veeam Data Cloud for Microsoft 365 will save the mailbox folder to a .PST file. For more information on how to get the downloaded data, see [Obtaining Downloaded Items](m365_obtain_downloaded_items.md). |
 
+Page updated 2026-08-04
