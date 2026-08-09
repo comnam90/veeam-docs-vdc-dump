@@ -3,7 +3,7 @@ title: "Restoring OneDrive Documents"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/m365_restore_onedrive_documents.html"
-last_updated: "6/16/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -66,3 +66,4 @@ For multi-geo tenants, the target OneDrive must belong to the same protected reg
 | tip |
 | You can download OneDrive documents to your computer. To do that, select the check box next to the OneDrive document and click Download. Veeam Data Cloud will save the OneDrive document to a .ZIP file. For more information on how to get the downloaded data, see [Obtaining Downloaded Items](m365_obtain_downloaded_items.md). |
 
+Page updated 2026-08-04
