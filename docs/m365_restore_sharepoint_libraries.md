@@ -3,7 +3,7 @@ title: "Restoring SharePoint Libraries"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/m365_restore_sharepoint_libraries.html"
-last_updated: "6/16/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -67,3 +67,4 @@ You can click Advanced options to display more options.
 | tip |
 | You can download SharePoint libraries to your computer. To do that, in the Actions column of the SharePoint library, click Download. Veeam Data Cloud will save the SharePoint content to a .ZIP file. For more information on how to get the downloaded data, see [Obtaining Downloaded Items](m365_obtain_downloaded_items.md). |
 
+Page updated 2026-08-04

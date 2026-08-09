@@ -3,7 +3,7 @@ title: "Restoring SharePoint List Items"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/m365_restore_sharepoint_items.html"
-last_updated: "6/16/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -53,3 +53,4 @@ For multi-geo tenants, the target site must belong to the same protected regions
 | NOTE |
 | Options to download SharePoint lists and list items are unavailable. |
 
+Page updated 2026-08-04

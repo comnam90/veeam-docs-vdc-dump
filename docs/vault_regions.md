@@ -3,7 +3,7 @@ title: "Backup Storage Regions"
 product: "vdc"
 doc_type: "userguide"
 source_url: "https://helpcenter.veeam.com/docs/vdc/userguide/vault_regions.html"
-last_updated: "6/19/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -47,6 +47,26 @@ Backup Storage Regions for Foundation Core Editions
 | United Kingdom | ✔ | — |
 | United States | ✔ | ✔ |
 
+Backup Storage Regions for Foundation Non-Core Editions
+
+Backup Storage Regions for Foundation Non-Core Editions
+
+| Country | Azure Region | AWS Region |
+| Australia | ✔ | ✔ |
+| Brazil | ✔ | ✔ |
+| Canada | — | ✔ |
+| Germany | — | ✔ |
+| India | ✔ | — |
+| Indonesia | — | ✔ |
+| Japan | — | ✔ |
+| Malaysia | — | ✔ |
+| South Africa | ✔ | ✔ |
+| Switzerland | — | ✔ |
+| Taiwan | — | ✔ |
+| Thailand | — | ✔ |
+| United Arab Emirates | ✔ | — |
+| United States | ✔ | — |
+
 Backup Storage Regions for Advanced Core Editions
 
 For Advanced Core - Azure and Advanced Core - AWS editions, the following countries and storage regions are available:
@@ -89,28 +109,6 @@ Backup Storage Regions for Advanced Core Editions
 | West US 2 | — |
 | West US 3 | — |
 
-Backup Storage Regions for Foundation Non-Core Editions
-
-For Foundation Non-Core - Azure and Foundation Non-Core - AWS editions, Veeam Data Cloud Vault offers storage regions in the following countries:
-
-Backup Storage Regions for Foundation Non-Core Editions
-
-| Country | Azure Region | AWS Region |
-| Australia | ✔ | ✔ |
-| Brazil | ✔ | ✔ |
-| Canada | — | ✔ |
-| Germany | — | ✔ |
-| India | ✔ | — |
-| Indonesia | — | ✔ |
-| Japan | — | ✔ |
-| Malaysia | — | ✔ |
-| South Africa | ✔ | ✔ |
-| Switzerland | — | ✔ |
-| Taiwan | — | ✔ |
-| Thailand | — | ✔ |
-| United Arab Emirates | ✔ | — |
-| United States | ✔ | — |
-
 Backup Storage Regions for Advanced Non-Core Editions
 
 For Advanced Non-Core - Azure edition, the following countries and storage regions are available:
@@ -124,3 +122,54 @@ Backup Storage Regions for Advanced Non-Core Editions
 | South Africa West | — |
 | United States | East US | — |
 
+Backup Storage Regions for Archive Edition
+
+For the Archive edition, the following storage regions are available:
+
+Backup Storage Regions for Archive Edition
+
+| Country | Azure Region | AWS Region |
+| Australia | Australia Central | — |
+| Australia East | — |
+| Australia Southeast | — |
+| Austria | Austria East | — |
+| Canada | Canada Central | — |
+| Canada East | — |
+| France | France Central | — |
+| Germany | Germany West Central | — |
+| Hong Kong (SAR) | East Asia | — |
+| India | Central India | — |
+| South India | — |
+| West India | — |
+| Indonesia | Indonesia Central | — |
+| Ireland | North Europe | — |
+| Israel | Israel Central | — |
+| Italy | Italy North | — |
+| Japan | Japan East | — |
+| Japan West | — |
+| Malaysia | Malaysia West | — |
+| Netherlands | West Europe | — |
+| New Zealand | New Zealand North | — |
+| Norway | Norway East | — |
+| Qatar | Qatar Central | — |
+| Singapore | Southeast Asia | — |
+| South Africa | South Africa North | — |
+| South Africa West | — |
+| South Korea | Korea Central | — |
+| Korea South | — |
+| Sweden | Sweden Central | — |
+| Switzerland | Switzerland North | — |
+| United Arab Emirates | UAE North | — |
+| United Kingdom | UK South | — |
+| UK West | — |
+| United States | Central US | — |
+| East US | — |
+| East US 2 | — |
+| North Central US | — |
+| South Central US | — |
+| West Central US | — |
+| West US | — |
+| West US 2 | — |
+| West US 3 | — |
+
+Page updated 2026-08-06

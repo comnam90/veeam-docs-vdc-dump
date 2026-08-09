@@ -3,7 +3,7 @@ title: "Restoring Outlook Items"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/m365_restore_outlook_item.html"
-last_updated: "6/16/2026"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -41,6 +41,8 @@ If you select this option, you can use the Advanced options toggle to display mo
 
 If you select this option, in the Organization member and Target folder path fields specify the address of the target mailbox and the target mailbox folder.
 
+For multi-geo tenants, the target mailbox must belong to the same protected regions as the current tenant.
+
 You can also click Advanced options to display more options.
 
 [![Restoring Outlook Item](images/m365_restore_outlook_item_original_location.webp)](images/m365_restore_outlook_item_original_location.webp "Restoring Outlook Item")
@@ -65,3 +67,4 @@ You can also click Advanced options to display more options.
 | TIP |
 | Consider the following:   * You can download mailbox items to your computer. To do that, select the check box next to the item you want to download and click Download. Veeam Data Cloud for Microsoft 365 will save the mailbox item to an .MSG file. For more information on how to get the downloaded data, see [Obtaining Downloaded Items](m365_obtain_downloaded_items.md). * Restored items appear in an Outlook mailbox based on the received date, not the restore date. |
 
+Page updated 2026-08-04
