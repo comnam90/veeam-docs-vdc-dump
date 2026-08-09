@@ -3,7 +3,7 @@ title: "Managing AWS KMS Connections"
 product: "vdc"
 doc_type: "provider"
 source_url: "https://helpcenter.veeam.com/docs/vdc/provider/sf_settings_kms.html"
-last_updated: "10/23/2025"
+last_updated: "2026"
 product_version: ""
 ---
 
@@ -23,5 +23,7 @@ Before you connect to an AWS account, check the following prerequisites:
 In This Section
 
 * [Adding AWS KMS Connections](sf_settings_kms_add.md)
+* [Editing AWS KMS Connections](sf_settings_kms_edit.md)
 * [Removing AWS KMS Connections](sf_settings_kms_remove.md)
 
+Page updated 2026-07-09
